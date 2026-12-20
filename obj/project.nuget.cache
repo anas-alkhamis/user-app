@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "EBD5QoJnHks=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\AnasAlKhamisCubesPla\\OneDrive - Cubesplatform\\Desktop\\UserApp\\UserApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\AnasAlKhamisCubesPla\\.nuget\\packages\\microsoft.aspnetcore.openapi\\11.0.1\\microsoft.aspnetcore.openapi.11.0.1.nupkg.sha512",
+    "C:\\Users\\AnasAlKhamisCubesPla\\.nuget\\packages\\microsoft.openapi\\3.11.0\\microsoft.openapi.3.11.0.nupkg.sha512"
+  ],
+  "logs": []
+}

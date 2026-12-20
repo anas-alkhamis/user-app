@@ -1,0 +1,30 @@
+@host = http://localhost:5276
+
+### Get all users
+GET {{host}}/api/users
+token: 123
+
+### Get one user
+GET {{host}}/api/users/1
+token: 123
+
+### Create a user
+POST {{host}}/api/users
+token: 123
+Content-Type: application/json
+
+{ "name": "Grace", "email": "grace@example.com", "age": 45 }
+
+### Update a user
+PUT {{host}}/api/users/1
+token: 123
+Content-Type: application/json
+
+{ "name": "Ada Lovelace", "email": "ada@example.com", "age": 37 }
+
+### Delete a user
+DELETE {{host}}/api/users/1
+token: 123
+
+### No token (401)
+GET {{host}}/api/users
